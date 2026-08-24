@@ -1,0 +1,61 @@
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Alur Penelitian}}{55}{figure.caption.12}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Arsitektur Sistem POS}}{57}{figure.caption.13}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces \textit {Use Case Diagram} Sistem POS}}{60}{figure.caption.14}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces \textit {Activity Diagram} Registrasi Toko Baru}}{70}{figure.caption.28}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces \textit {Activity Diagram} \textit {Login} Akun}}{71}{figure.caption.29}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces \textit {Activity Diagram} Mengelola Katalog Produk}}{72}{figure.caption.30}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces \textit {Activity Diagram} Mengelola Kategori}}{73}{figure.caption.31}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces \textit {Activity Diagram} Melakukan \textit {Checkout}}}{75}{figure.caption.32}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces \textit {Activity Diagram} Mengaudit Riwayat Stok}}{76}{figure.caption.33}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces \textit {Activity Diagram} Melihat \textit {Dashboard}}}{77}{figure.caption.34}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces \textit {Activity Diagram} Melihat Prediksi Penjualan Harian}}{78}{figure.caption.35}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces \textit {Activity Diagram} Melihat Riwayat Analisis}}{79}{figure.caption.36}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces \textit {Activity Diagram} Sinkronisasi Data}}{80}{figure.caption.37}%
+\contentsline {figure}{\numberline {3.14}{\ignorespaces \textit {Activity Diagram} Kirim \textit {Broadcast} Notifikasi}}{81}{figure.caption.38}%
+\contentsline {figure}{\numberline {3.15}{\ignorespaces \textit {Activity Diagram} Mengelola Karyawan}}{82}{figure.caption.39}%
+\contentsline {figure}{\numberline {3.16}{\ignorespaces \textit {Activity Diagram} Mengatur Profil Toko}}{84}{figure.caption.40}%
+\contentsline {figure}{\numberline {3.17}{\ignorespaces Desain Halaman \textit {Register}}}{86}{figure.caption.41}%
+\contentsline {figure}{\numberline {3.18}{\ignorespaces Desain Halaman \textit {Login}}}{87}{figure.caption.42}%
+\contentsline {figure}{\numberline {3.19}{\ignorespaces Desain Halaman Pemilihan Toko}}{88}{figure.caption.43}%
+\contentsline {figure}{\numberline {3.20}{\ignorespaces Desain Halaman Kelola Katalog Produk}}{89}{figure.caption.44}%
+\contentsline {figure}{\numberline {3.21}{\ignorespaces Desain Halaman Kelola Kategori}}{90}{figure.caption.45}%
+\contentsline {figure}{\numberline {3.22}{\ignorespaces Desain Halaman Kasir}}{91}{figure.caption.46}%
+\contentsline {figure}{\numberline {3.23}{\ignorespaces Desain Halaman Pembayaran}}{92}{figure.caption.47}%
+\contentsline {figure}{\numberline {3.24}{\ignorespaces Desain Halaman Dasbor}}{93}{figure.caption.48}%
+\contentsline {figure}{\numberline {3.25}{\ignorespaces Desain Halaman Laporan}}{94}{figure.caption.49}%
+\contentsline {figure}{\numberline {3.26}{\ignorespaces Desain Halaman Prediksi Penjualan Harian}}{95}{figure.caption.50}%
+\contentsline {figure}{\numberline {3.27}{\ignorespaces Desain Halaman Riwayat Analisis}}{96}{figure.caption.51}%
+\contentsline {figure}{\numberline {3.28}{\ignorespaces Desain Halaman Profil Toko}}{97}{figure.caption.52}%
+\contentsline {figure}{\numberline {3.29}{\ignorespaces Desain Halaman Pengaturan}}{98}{figure.caption.53}%
+\contentsline {figure}{\numberline {3.30}{\ignorespaces Alur Kerja Algoritma \textit {Long Short-Term Memory} (LSTM)}}{100}{figure.caption.54}%
+\contentsline {figure}{\numberline {3.31}{\ignorespaces \textit {Flowchart} Perhitungan Sel \textit {Long Short-Term Memory}}}{103}{figure.caption.55}%
+\contentsline {figure}{\numberline {3.32}{\ignorespaces Bagan Alur Metode Penelitian}}{126}{figure.caption.63}%
+\contentsline {figure}{\numberline {3.33}{\ignorespaces Arsitektur Sistem}}{128}{figure.caption.64}%
+\contentsline {figure}{\numberline {3.34}{\ignorespaces \textit {Use Case Diagram}}}{131}{figure.caption.65}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Implementasi Halaman Registrasi}}{139}{figure.caption.66}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Implementasi Halaman \textit {Login}}}{140}{figure.caption.67}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Implementasi Halaman Informasi Toko}}{141}{figure.caption.68}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Implementasi Halaman Pilih Toko}}{142}{figure.caption.69}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Implementasi Halaman Dasbor Owner}}{143}{figure.caption.70}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Implementasi Halaman Kelola Produk dan Tambah Produk}}{144}{figure.caption.71}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Implementasi Halaman Kelola Kategori}}{145}{figure.caption.72}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Implementasi Halaman Kelola Stok dan Ubah Stok Produk}}{146}{figure.caption.73}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Implementasi Halaman Riwayat Stok}}{147}{figure.caption.74}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Implementasi Halaman Kasir (POS) dan Detail Pesanan}}{148}{figure.caption.75}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Implementasi Halaman Pembayaran}}{149}{figure.caption.76}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Implementasi Halaman Riwayat Transaksi}}{150}{figure.caption.77}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Implementasi Halaman Struk Digital}}{151}{figure.caption.78}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Implementasi Halaman Laporan Analitik}}{152}{figure.caption.79}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Implementasi Halaman Prediksi Penjualan Harian (\textit {Smart Analytics})}}{153}{figure.caption.80}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Implementasi Halaman Riwayat Analisis}}{154}{figure.caption.81}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Kurva Kerugian Pelatihan (\textit {Training Loss Curve}) Model LSTM}}{165}{figure.caption.84}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces Grafik Pendapatan Aktual vs. Prediksi Model LSTM Hybrid}}{173}{figure.caption.86}%
+\contentsline {figure}{\numberline {4.19}{\ignorespaces Boxplot Distribusi MAE Hasil Pengujian \textit {Multi-Seed}}}{177}{figure.caption.88}%
+\addvspace {10\p@ }

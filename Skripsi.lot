@@ -1,0 +1,44 @@
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces \textit {State of the Art}}}{11}{table.2.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Struktur Data \textit {Dataset} Final Penelitian}}{49}{table.caption.10}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Spesifikasi Perangkat Keras}}{53}{table.caption.11}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Spesifikasi Perangkat Lunak}}{53}{table.3.3}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces \textit {Use Case} Registrasi Toko Baru}}{61}{table.caption.15}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces \textit {Use Case} \textit {Login} Akun}}{62}{table.caption.16}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces \textit {Use Case} Mengelola Katalog Produk}}{62}{table.caption.17}%
+\contentsline {table}{\numberline {3.7}{\ignorespaces \textit {Use Case} Mengelola Kategori}}{63}{table.caption.18}%
+\contentsline {table}{\numberline {3.8}{\ignorespaces \textit {Use Case} Melakukan \textit {Checkout}}}{64}{table.caption.19}%
+\contentsline {table}{\numberline {3.9}{\ignorespaces \textit {Use Case} Mengaudit Riwayat Stok}}{64}{table.caption.20}%
+\contentsline {table}{\numberline {3.10}{\ignorespaces \textit {Use Case} Melihat \textit {Dashboard}}}{65}{table.caption.21}%
+\contentsline {table}{\numberline {3.11}{\ignorespaces \textit {Use Case} Melihat Prediksi Penjualan Harian}}{65}{table.caption.22}%
+\contentsline {table}{\numberline {3.12}{\ignorespaces \textit {Use Case} Melihat Riwayat Analisis}}{66}{table.caption.23}%
+\contentsline {table}{\numberline {3.13}{\ignorespaces \textit {Use Case} Sinkronisasi Data}}{67}{table.caption.24}%
+\contentsline {table}{\numberline {3.14}{\ignorespaces \textit {Use Case} Kirim \textit {Broadcast} Notifikasi}}{67}{table.caption.25}%
+\contentsline {table}{\numberline {3.15}{\ignorespaces \textit {Use Case} Mengelola Karyawan}}{68}{table.caption.26}%
+\contentsline {table}{\numberline {3.16}{\ignorespaces \textit {Use Case} Mengatur Profil Toko}}{68}{table.caption.27}%
+\contentsline {table}{\numberline {3.17}{\ignorespaces Skenario 1: Pengujian Model LSTM terhadap \textit {Baseline}}}{108}{table.caption.56}%
+\contentsline {table}{\numberline {3.18}{\ignorespaces Skenario 2: Pengujian Stabilitas \textit {Multi-Seed}}}{108}{table.caption.57}%
+\contentsline {table}{\numberline {3.19}{\ignorespaces Skenario 3: Pengujian Augmentasi Data Sintetis TimeGAN}}{109}{table.caption.58}%
+\contentsline {table}{\numberline {3.20}{\ignorespaces Skenario 4: Pengujian Horizon Prakiraan Rekursif}}{109}{table.caption.59}%
+\contentsline {table}{\numberline {3.21}{\ignorespaces Skenario Pengujian \textit {Black Box}}}{110}{table.3.21}%
+\contentsline {table}{\numberline {3.22}{\ignorespaces Jadwal Kegiatan Penelitian}}{114}{table.caption.60}%
+\contentsline {table}{\numberline {3.23}{\ignorespaces Spesifikasi Perangkat Keras}}{116}{table.caption.61}%
+\contentsline {table}{\numberline {3.24}{\ignorespaces Spesifikasi Perangkat Lunak}}{117}{table.3.24}%
+\contentsline {table}{\numberline {3.25}{\ignorespaces Variabel Data Penelitian}}{119}{table.caption.62}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Statistik Ringkas Dataset Pendapatan Harian}}{159}{table.caption.82}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Pembagian Dataset dan Dimensi Sequence}}{161}{table.caption.83}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Perbandingan Performa pada Data Uji (\textit {One-Step-Ahead})}}{172}{table.caption.85}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Statistik Performa LSTM Hybrid pada 10 Seed}}{176}{table.caption.87}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Perbandingan Performa Eksperimen Augmentasi TimeGAN (\textit {Multi-Step}, Horizon 7)}}{178}{table.caption.89}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Galat Prediksi Rekursif per Horizon Prakiraan}}{180}{table.caption.90}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces Rekapitulasi Hasil Pengujian Keempat Skenario}}{182}{table.caption.91}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Hasil Pengujian Black Box}}{183}{table.4.8}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Hasil Pengujian Mekanisme Sinkronisasi}}{185}{table.caption.92}%
+\contentsline {table}{\numberline {4.10}{\ignorespaces Hasil Pengujian White Box}}{187}{table.caption.93}%
+\addvspace {10\p@ }
